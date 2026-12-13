@@ -1,0 +1,15 @@
+{
+  "name": "colecta",
+  "displayName": "Colecta",
+  "version": "1.0.0",
+  "description": "Ask Claude about your own Instagram: posts, reach, formats, audience and reel reads, from Instagram's own numbers. Read-only.",
+  "author": { "name": "Colecta", "email": "contact@colecta.ai", "url": "https://www.colecta.ai" },
+  "homepage": "https://www.colecta.ai/mcp",
+  "license": "MIT",
+  "keywords": ["instagram", "analytics", "reels", "creators", "social media"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.colecta.ai/mcp",
+  "supportUrl": "https://www.colecta.ai/mcp",
+  "privacyPolicyUrl": "https://www.colecta.ai/privacy",
+  "termsOfServiceUrl": "https://www.colecta.ai/terms"
+}
