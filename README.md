@@ -1,15 +1,26 @@
-# Colecta for Claude
+# Colecta for ChatGPT, Claude and MCP clients
 
-Ask Claude about **your own Instagram** — what's working, why reach dropped, which format to post next, and how a reel holds attention — answered from the exact numbers Instagram reports for your account.
+Compare saves, reach and shares across your Instagram posts using your own account data. The hosted server works independently of the optional Claude package in this repository.
 
-This plugin connects Claude to [Colecta](https://www.colecta.ai)'s remote MCP server and adds a skill that keeps answers grounded: every figure comes from a tool result, posts are compared with your own usual rather than internet averages, and thin accounts are flagged instead of over-read.
+## ChatGPT
+
+1. In [ChatGPT Plugins](https://chatgpt.com/plugins) on the web, choose **+ → Add custom MCP server**. Your workspace must allow custom plugins.
+2. Name it **Colecta**, paste `https://mcp.colecta.ai/v1` as the server URL and select OAuth.
+3. Review the warning, create the plugin and continue to Colecta. Verify the returning domain is chatgpt.com before authorizing. If Google sign-in takes you to Today, reopen the plugin and choose **Continue connecting app**.
+4. Select Colecta in chat and ask “What is my Instagram handle and how many posts are stored?” Then try “Which three posts got the most saves?”
+
+## Claude and other clients
+
+Use Settings → Connectors → Add custom connector in Claude, or add the URL in any client supporting remote MCP over Streamable HTTP with OAuth, dynamic registration and PKCE S256. Each user signs in to their own account. Never paste an Instagram password, cookie or token in chat.
+
+The Claude package bundles the same endpoint in `.mcp.json` and an optional [analysis skill](skills/read-my-instagram/SKILL.md). Other clients receive instructions and tool descriptions directly from the server. No local installation is needed. Revoke a connection under Colecta Settings → AI integrations.
 
 ## What you need
 
 - A [Colecta](https://www.colecta.ai) account with a connected Instagram **Professional** (Business or Creator) account.
 - An active Colecta plan or the 14-day free trial.
 
-The first time Claude uses a Colecta tool, you'll be asked to sign in to Colecta (OAuth). No keys or tokens go in any file.
+When you connect, you'll be asked to sign in to Colecta (OAuth). No keys or tokens go in any file.
 
 ## What's included
 
@@ -31,7 +42,7 @@ The first time Claude uses a Colecta tool, you'll be asked to sign in to Colecta
 | `get_reel_read` | A reel read's progress and findings |
 | `list_reel_reads` | Your recent reel reads |
 
-Everything is **read-only** on Instagram: nothing can post, comment, message or follow. The reel tools appear only when reel reads are turned on for your account.
+Access is **read-only** on Instagram: nothing can post, comment, message or follow. The reel tools appear only when reel reads are turned on for your account.
 
 ## Example questions
 
